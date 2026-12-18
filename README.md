@@ -31,6 +31,6 @@ I also do AI-assisted vulnerability research: a multi-agent workflow that review
 
 ## Background
 
-Before moving into AI in 2020, I spent more than 20 years in technical service engineering (medical devices, IT infrastructure) and running my own businesses, plus ten years as a firefighter and ambulance medic. That's why my work centres on systems that must not fail quietly.
+Before moving into AI in 2020, I spent more than 20 years in technical service engineering (medical devices, IT infrastructure) and running my own businesses, plus twelve years as a firefighter and ambulance medic. That's why my work centres on systems that must not fail quietly.
 
 Python, Rust, TypeScript. Swedish (native), English, Finnish.
