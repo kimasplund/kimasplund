@@ -6,7 +6,7 @@ AI agent engineer in Vaasa, Finland. I build agents that run real workflows in p
 
 ## In production
 
-**Aino** runs the EU B2B sales of a product line end to end: prospecting, outreach and customer correspondence in four languages, the CRM, and orders booked into Odoo through to invoice. It's built on Hermes Agent and Claude. The guardrails live in code: a banned-claims preflight across 18 languages, a tool-call guard, approval gates before a new market goes live, and audit trails for opt-outs and customer promises. The code is private because it runs a live business.
+**Aino** runs the EU B2B sales of a product line end to end: prospecting, outreach and customer correspondence, the CRM, and orders booked into Odoo through to invoice. It's built on Hermes Agent and Claude. The guardrails live in code: a banned-claims preflight across 18 languages, a tool-call guard, approval gates before a new market goes live, and audit trails for opt-outs and customer promises. The code is private because it runs a live business.
 
 ## Evaluation and observability
 
