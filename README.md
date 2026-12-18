@@ -25,6 +25,10 @@ AI agent engineer in Vaasa, Finland. I build agents that run real workflows in p
 - **[rust-p2p-usb](https://github.com/kimasplund/rust-p2p-usb)**: use a USB device plugged into another machine anywhere on the internet, peer to peer over QUIC with Iroh. Alpha.
 - **[gnome-oled-shield](https://github.com/kimasplund/gnome-oled-shield)**, **[Linux-Samsung-Nvme-Firmware-Iso-Extractor](https://github.com/kimasplund/Linux-Samsung-Nvme-Firmware-Iso-Extractor)**, **[Ubuntu_Intel_RST_Install](https://github.com/kimasplund/Ubuntu_Intel_RST_Install)**: Linux tools for OLED burn-in, Samsung SSD firmware updates and installs on Intel RST RAID.
 
+## Security research
+
+I also do AI-assisted vulnerability research: a multi-agent workflow that reviews open-source blockchain protocols and the backend services around them, proves each issue with tests against the real code, and reports through coordinated disclosure programs. Targets and findings stay confidential until fixed and approved for disclosure.
+
 ## Background
 
 Before moving into AI in 2020, I spent more than 20 years in technical service engineering (medical devices, IT infrastructure) and running my own businesses, plus ten years as a firefighter and ambulance medic. That's why my work centres on systems that must not fail quietly.
